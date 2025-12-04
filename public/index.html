@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechDaily - AI & Productivity Tools</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-microchip"></i>
+                <span>TechDaily</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#today">Today's Tech</a>
+                <a href="#archive">Archive</a>
+                <a href="#about">About</a>
+                <a href="admin.html" class="admin-link">
+                    <i class="fas fa-cog"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-title">
+                <span class="gradient-text">Daily AI Tools & Productivity Apps</span>
+            </h1>
+            <p class="hero-subtitle">
+                Discover the latest technologies for daily life and work automation
+            </p>
+            <div class="update-info">
+                <i class="fas fa-clock"></i>
+                <span>Updates daily at 10:00 PM (Sri Lanka Time)</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="date-section">
+            <div class="date-header">
+                <h2 id="current-date"></h2>
+                <button id="refresh-btn" class="refresh-button">
+                    <i class="fas fa-sync-alt"></i> Refresh
+                </button>
+            </div>
+        </section>
+
+        <section class="tech-grid" id="tech-container">
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+                <p>Loading today's technologies...</p>
+            </div>
+        </section>
+
+        <section class="archive-section" id="archive">
+            <h2>Previous Days</h2>
+            <div class="archive-grid" id="archive-container">
+                <!-- Archive items will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TechDaily. Powered by Google AI</p>
+            <div class="footer-links">
+                <a href="#privacy">Privacy</a>
+                <a href="#terms">Terms</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com;
+    style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+    img-src 'self' data: https:;
+    connect-src 'self' https://generativelanguage.googleapis.com http://localhost:3000;
+    frame-src 'self';">
+    <title>Admin Panel - TechDaily</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-microchip"></i>
+                <span>TechDaily Admin</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html">
+                    <i class="fas fa-home"></i> Back to Site
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container admin-container">
+        <h1>Admin Settings</h1>
+
+        <div class="admin-card">
+            <h2><i class="fas fa-key"></i> API Configuration</h2>
+            <div class="form-group">
+                <label for="api-key">Google AI API Key</label>
+                <input type="password" id="api-key" placeholder="Enter your Google AI API key">
+                <small>Get your API key from <a href="https://makersuite.google.com/app/apikey" target="_blank">Google
+                        AI Studio</a></small>
+            </div>
+        </div>
+
+        <div class="admin-card">
+            <h2><i class="fas fa-clock"></i> Schedule Settings</h2>
+            <div class="form-group">
+                <label for="update-time">Daily Update Time (Sri Lanka Time)</label>
+                <input type="time" id="update-time" value="22:00">
+                <small>Current schedule: Updates at <span id="current-schedule">10:00 PM</span></small>
+            </div>
+        </div>
+
+        <div class="admin-card">
+            <h2><i class="fas fa-robot"></i> Content Generation</h2>
+            <div class="form-group">
+                <label for="tech-count">Number of Technologies per Day</label>
+                <input type="number" id="tech-count" min="5" max="20" value="10">
+            </div>
+            <div class="form-group">
+                <label for="categories">Categories (comma-separated)</label>
+                <textarea id="categories"
+                    rows="3">AI Tools, Productivity Apps, Automation Software, Developer Tools, Communication Apps, Design Tools, Data Analytics, Cloud Services</textarea>
+            </div>
+        </div>
+
+        <div class="admin-card">
+            <h2><i class="fas fa-play"></i> Manual Actions</h2>
+            <div class="button-group">
+                <button id="generate-now" class="btn btn-primary">
+                    <i class="fas fa-magic"></i> Generate Now
+                </button>
+                <button id="clear-cache" class="btn btn-secondary">
+                    <i class="fas fa-trash"></i> Clear Cache
+                </button>
+                <button id="test-api" class="btn btn-secondary">
+                    <i class="fas fa-vial"></i> Test API
+                </button>
+            </div>
+        </div>
+
+        <div class="admin-card">
+            <button id="save-settings" class="btn btn-success btn-large">
+                <i class="fas fa-save"></i> Save All Settings
+            </button>
+        </div>
+
+        <div id="status-message" class="status-message"></div>
+    </main>
+
+    <script src="js/admin.js"></script>
+</body>
+
+</html>
